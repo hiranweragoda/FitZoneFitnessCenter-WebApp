@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Feedback Form</title>
+    <link rel="stylesheet" href="feedback ori.css">
+    <link rel="stylesheet" href="home.css" />
+</head>
+<header>
+    <div class="containerr">
+        <h1><span class="orange-text">FitZone</span> Fitness Center</h1>
+        <img src="gym3.png" alt="FitZone Logo" id="hero-logo">
+     
+    </div>
+</header>
+<body>
+    <style>
+
+
+        header, footer {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+            backdrop-filter: blur(10px); /* Blur effect */
+            -webkit-backdrop-filter: blur(10px); /* For Safari support */
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* Subtle border */
+            padding: 1rem 0;
+            text-align: center;
+            color: white;
+            border-radius: 10px;
+        }
+        body{
+        
+        background-image: url(new2.jpeg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            background-size: 100% 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+           
+        }
+        #hero-logo {
+    position: absolute;
+    top:30px;
+    left: 20px; /* Moves the logo to the left */
+    max-width: 120px; /* Adjust size as needed */
+    height: auto;
+}
+.orange-text {
+    color: orange;
+}
+  
+
+        </style>
+
+    <h2>User Feedback</h2>
+
+    <form method="POST" action="feedback_form.php">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="feedback">Feedback:</label>
+        <textarea id="feedback" name="feedback" rows="5" required></textarea><br><br>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+</body>
+</html>

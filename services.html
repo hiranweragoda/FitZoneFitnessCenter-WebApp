@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+
+    <link rel="stylesheet" href="service.css" />
+</head>
+<style>
+/* Search Bar Styles */
+#menuSearchBar {
+    padding: 8px;
+    margin: 10px 0;
+    width: 200px;
+    border: 2px solid rgb(0, 229, 255); /* Changed border color to orange */
+    border-radius: 50px; /* Makes the search bar circular */
+    font-size: 16px;
+    margin-bottom: 20px; /* Added margin to create space between search and menu */
+}
+
+        /* Menu Bar Styles */
+        .nav-links {
+    display: flex;
+    justify-content: space-between; /* Space between menu items */
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    padding: 10px; /* Added padding for spacing */
+    border-radius: 30px; /* Rounded corners */
+    overflow: hidden; /* Ensures the rounded corners are preserved */
+    backdrop-filter: blur(10px); /* Blur effect for glassmorphism */
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for contrast */
+}
+
+
+        .nav-links li {
+            list-style-type: none; /* Removes default list styling */
+        }
+
+        .nav-links li a {
+            color: white; /* White text color */
+            text-decoration: none; /* Removes underline from links */
+            padding: 10px 15px; /* Adds padding around the text for clickable area */
+        }
+
+        /* Menu Links hover effect */
+        .nav-links li a:hover {
+            text-decoration: underline; /* Underline links on hover */
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 0.5rem;
+                width: 100%; /* Full-width on small screens */
+                border-radius: 0; /* Remove rounding for mobile */
+            }
+
+            #menuSearchBar {
+                width: 100%; /* Full-width on small screens */
+                margin-bottom: 10px;
+            }
+        }
+/* Menu Links hover effect */
+.nav-links li a:hover {
+    background-color: rgb(245, 129, 6); /* Set background to black on hover */
+    color: white; /* Ensure text remains white */
+    border-radius: 30px; /* Make the button rounded */
+    text-decoration: none; /* Remove underline */
+}
+/* Menu Links hover effect */
+footer {
+    width: 100%;
+    height: 100px;
+    margin-top: 15%;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(10px); /* Blur effect for glassmorphism */
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    border-top: 1px solid rgba(255, 255, 255, 0.3); /* Light border at the top */
+    padding: 20px;
+}
+#hero-logo {
+    position: absolute;
+    top: 10px;
+    left: 10px; /* Moves the logo to the left */
+    max-width: 120px; /* Adjust size as needed */
+    height: auto;
+}
+.orange-text {
+    color: orange;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.service-card {
+    background: white; /* White background for the cards */
+    color: orange; /* Orange text color */
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 165, 0, 0.3); /* Light orange border */
+    text-align: center;
+    font-size: 18px;
+   
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #333; /* Darker text for readability */
+    margin-top: 10px;
+}
+
+.service-card:hover {
+    background-color: rgba(255, 165, 0, 0.1); /* Light orange background on hover */
+    color: white; /* White text on hover */
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+
+
+</style>
+<script>
+          function searchMenu() {
+            let input = document.getElementById('menuSearchBar').value.toLowerCase(); // Updated to use the new ID
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+</script>
+<body>
+   
+
+    <header>
+                  
+        <div class="container">
+     
+            <img src="gym3.png" alt="FitZone Logo" id="hero-logo">
+            <nav>
+                <!-- Updated ID for the search bar -->
+              
+                <ul class="nav-links">
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="membership.php">Membership</a></li>
+                    <li><a href="schedule.php">Schedule</a></li>
+                    <li><a href="Facilities.html">Facilities</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="trainers.php">Trainers</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+                <h1><span class="orange-text">FitZone</span> Fitness Center</h1>
+
+                <input type="text" id="menuSearchBar" onkeyup="searchMenu()" placeholder="Search menu...">
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+    
+
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Personal Training</h3>
+                <p>One-on-one sessions with a certified personal trainer to help you achieve your fitness goals.</p>
+            </div>
+            <div class="service-card">
+                <h3>Group Fitness Classes</h3>
+                <p>Join group sessions that are fun, motivating, and a great way to stay fit with others.</p>
+            </div>
+            <div class="service-card">
+                <h3>Gym Facilities</h3>
+                <p>Access to fully equipped gym facilities with modern fitness equipment and equipment.</p>
+            </div>
+            <div class="service-card">
+                <h3>Nutrition and Wellness Coaching</h3>
+                <p>Receive personalized nutrition advice and wellness tips to complement your fitness journey.</p>
+            </div>
+            <div class="service-card">
+                <h3>Fitness Programs for Beginners</h3>
+                <p>Start your fitness journey with beginner-friendly programs designed to get you in shape.</p>
+            </div>
+            <div class="service-card">
+                <h3>Yoga and Pilates</h3>
+                <p>Relax and strengthen your body with yoga and Pilates classes for all skill levels.</p>
+            </div>
+            <div class="service-card">
+                <h3>Corporate Wellness Programs</h3>
+                <p>Offer wellness programs to your employees to improve their health and productivity.</p>
+            </div>
+            <div class="service-card">
+                <h3>Online Coaching and Virtual Classes</h3>
+                <p>Take part in online coaching and virtual classes from the comfort of your home or office.</p>
+            </div>
+        </div>
+        
+
+
+    <footer>
+        <p>&copy; 2025  FitZone Fitness Center. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

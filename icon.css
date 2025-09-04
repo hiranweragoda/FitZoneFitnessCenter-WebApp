@@ -1,0 +1,38 @@
+/* body{
+    display: flex;
+    height: 100vh;
+} */
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 300px;
+   
+    padding: 60px;
+}
+
+a{
+    margin: 10px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    width: 80px; 
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-size: 2rem;
+    color: var(--color);
+}
+
+
+a:hover{
+    background: var(--color);
+    color: #010101;
+    box-shadow: 0 0 5px var(--color), 
+                 0 0 50px var(--color), 
+                    0 0 75px var(--color), 
+                   0 0 100px var(--color) ;
+}

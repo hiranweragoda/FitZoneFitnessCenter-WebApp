@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link rel="stylesheet" href="trainers.css" />
+    <style>
+        #menuSearch {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        
+    </style>
+    <script>
+        function searchMenu() {
+            let input = document.getElementById('menuSearch').value.toLowerCase();
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1> FitZone Fitness Center</h1>
+            <input type="text" id="menuSearch" onkeyup="searchMenu()" placeholder="Search menu...">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="membership.php">Membership</a></li>
+                    <li><a href="schedule.php">Schedule</a></li>
+                    <li><a href="Facilities.html">Facilities</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="trainers.php">Trainers</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="HTMLPage4.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Trainers at  FitZone Fitness Center</h2>
+
+        <div class="Trainers" id="Gents">
+            <h3>Gents Trainers</h3>
+            <div class="trainer-card">
+                <img src="doctor1.jpg" alt="Shalana Fernando">
+                <h3>Shalana Fernando</h3>
+                <p class="price">$10/month</p>
+                <p>Email: shalanafernando@gmail.com</p>
+                <p>Phone: +94 71 234 5678</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+            <div class="trainer-card">
+                <img src="doctor.jpg" alt="Ruwan Silva">
+                <h3>Ruwan Silva</h3>
+                <p class="price">$20/month</p>
+                <p>Email: ruwansilva@gmail.com</p>
+                <p>Phone: +94 77 234 5679</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+            <div class="trainer-card">
+                <img src="doctor3.jpg" alt="Anura Wijesekara">
+                <h3>Anura Wijesekara</h3>
+                <p class="price">$30/month</p>
+                <p>Email: anurawijesekara@gmail.com</p>
+                <p>Phone: +94 71 234 5680</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+           
+        </div>
+
+        <div class="Trainers" id="Ledies">
+            <h3>Ladies Trainers</h3>
+           
+            <div class="trainer-card">
+                <img src="doctor2.jpg" alt="Kalpani Rathnayake">
+                <h3>Kalpani Rathnayake</h3>
+                <p class="price">$10/month</p>
+                <p>Email: kalpanirathnayake.com</p>
+                <p>Phone: +94 75 876 5435</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+            <div class="trainer-card">
+                <img src="doctor4.jpg" alt="Malini Wijesinghe">
+                <h3>Malini Wijesinghe</h3>
+                <p class="price">$20/month</p>
+                <p>Email: maliniwijesinghe@gmail.com</p>
+                <p>Phone: +94 70 876 5436</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+            <div class="trainer-card">
+                <img src="doctor13.jpg" alt="Samantha Herath">
+                <h3>Samantha Herath</h3>
+                <p class="price">$30/month</p>
+                <p>Email: samanthaherath@gmail.com</p>
+                <p>Phone: +94 77 876 5437</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+        </div>
+
+        <div class="Trainers" id="Professional">
+            <h3>Professional Trainers</h3>
+            <div class="trainer-card">
+                <img src="doctor5.jpg" alt="Piyumi Senarath">
+                <h3>Piyumi Senarath</h3>
+                <p class="price">$50/month</p>
+                <p>Email: piyumisenarath@gmail.com</p>
+                <p>Phone: +94 77 578 4567</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+            <div class="trainer-card">
+                <img src="doctor14.jpg" alt=Chathura Senanayake">
+                <h3>Chathura Senanayake</h3>
+                <p class="price">$60/month</p>
+                <p>Email: chathurasenanayake.com</p>
+                <p>Phone: +94 70 432 5437</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+            <div class="trainer-card">
+                <img src="doctor15.jpg" alt="Manoj Peris">
+                <h3>Manoj Peris</h3>
+                <p class="price">$70/month</p>
+                <p>Email: manojperis@gmail.com</p>
+                <p>Phone: +94 71 4567 5433</p>
+                <button class="buy-button" onclick="loginMessage()">Hire</button>
+            </div>
+           
+        </div>
+    </div>
+
+    <script>
+        function loginMessage() {
+    alert("Please log in first to Hire to Trainer!");
+}
+
+    </script>
+
+ <footer>
+        <p>&copy; 2025  FitZone Fitness Center. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link rel="stylesheet" href="contact _new.css" />
+    <link rel="stylesheet" href="map.css" />
+    <style>
+ /* Search Bar Styles */
+ #menuSearchBar {
+    padding: 8px;
+    margin: 10px 0;
+    width: 200px;
+    border: 2px solid rgb(0, 229, 255); /* Changed border color to orange */
+    border-radius: 50px; /* Makes the search bar circular */
+    font-size: 16px;
+    margin-bottom: 20px; /* Added margin to create space between search and menu */
+}
+
+        /* Menu Bar Styles */
+        .nav-links {
+    display: flex;
+    justify-content: space-between; /* Space between menu items */
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    padding: 10px; /* Added padding for spacing */
+    border-radius: 30px; /* Rounded corners */
+    overflow: hidden; /* Ensures the rounded corners are preserved */
+    backdrop-filter: blur(10px); /* Blur effect for glassmorphism */
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for contrast */
+}
+
+        .nav-links li {
+            list-style-type: none; /* Removes default list styling */
+        }
+
+        .nav-links li a {
+            color: white; /* White text color */
+            text-decoration: none; /* Removes underline from links */
+            padding: 10px 15px; /* Adds padding around the text for clickable area */
+        }
+
+        /* Menu Links hover effect */
+        .nav-links li a:hover {
+            text-decoration: underline; /* Underline links on hover */
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 0.5rem;
+                width: 100%; /* Full-width on small screens */
+                border-radius: 0; /* Remove rounding for mobile */
+            }
+
+            #menuSearchBar {
+                width: 100%; /* Full-width on small screens */
+                margin-bottom: 10px;
+            }
+        }
+/* Menu Links hover effect */
+.nav-links li a:hover {
+    background-color: rgb(245, 129, 6); /* Set background to black on hover */
+    color: white; /* Ensure text remains white */
+    border-radius: 30px; /* Make the button rounded */
+    text-decoration: none; /* Remove underline */
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    margin-top: 15%;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(10px); /* Blur effect for glassmorphism */
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    border-top: 1px solid rgba(255, 255, 255, 0.3); /* Light border at the top */
+    padding: 20px;
+}
+#hero-logo {
+    position: absolute;
+    top: 10px;
+    left: 10px; /* Moves the logo to the left */
+    max-width: 120px; /* Adjust size as needed */
+    height: auto;
+}
+.orange-text {
+    color: orange;
+}
+
+
+
+
+
+    </style>
+    <script>
+             function searchMenu() {
+            let input = document.getElementById('menuSearchBar').value.toLowerCase(); // Updated to use the new ID
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+        
+    </script>
+</head>
+<body>
+    <header>
+                  
+        <div class="container">
+     
+    
+            <nav>
+                <!-- Updated ID for the search bar -->
+              
+                <ul class="nav-links">
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="membership.php">Membership</a></li>
+                    <li><a href="schedule.php">Schedule</a></li>
+                    <li><a href="Facilities.html">Facilities</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="trainers.php">Trainers</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+                <h1><span class="orange-text">FitZone</span> Fitness Center</h1>
+
+                <input type="text" id="menuSearchBar" onkeyup="searchMenu()" placeholder="Search menu...">
+            </nav>
+        </div>
+    </header>
+
+
+
+
+    <section id="contact">
+        <div class="container">
+            <img src="gym3.png" alt="FitZone Logo" id="hero-logo">
+            <h2> FitZone Fitness Center</h2>
+            <div class="contact-boxes">
+            
+                <div class="box2">
+                 
+                    <h4> FitZone Fitness</h4>
+                    <ul>
+                        <li>FitZone Fitness Center, Kurunegala</li>
+                        <li>037-5731945</li>
+                        <li>FitZoneFitnessCenter@gmail.com</li>
+             
+                    </ul>
+                </div>
+            </div>
+            <p>Please complete the form below, so we can provide quick and efficient service.</p>
+        </div>
+        <div class="row">
+            <div class="column">
+            </div>
+                
+            <div class="column">
+                <form action="contact.php" method="POST">
+                    <label for="fname">Full Name</label>
+                    <input type="text" id="fname" name="fullname" placeholder="Your name.." required>
+            
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Your email id.." required />
+            
+                    <label for="pnumber">Phone Number</label>
+                    <input type="text" id="pnumber" name="phonenumber" placeholder="Enter 10 digits" required />
+            
+                   
+            
+                    <label for="subject">Subject</label>
+                    <textarea id="subject" name="subject" placeholder="Write something.." style="height:170px" required></textarea>
+            
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+            <section class="map-section">
+                <h2>Find Us</h2>
+                <div class="map-container">
+                    <!-- Google Maps embed code -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.4753339654486!2d80.36210537484013!3d7.4686069129191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae3398ab05d906f%3A0x1f33ace28e75447c!2sBauddhaloka%20Mawatha%2C%20Kurunegala!5e0!3m2!1sen!2slk!4v1711006324125!5m2!1sen!2slk" 
+                        width="100%" 
+                        height="450" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </section>
+            
+
+            <footer>
+                <p>&copy;  2025  FitZone Fitness Center. All Rights Reserved.</p>
+                <nav>
+                    <ul class="footer-nav">
+                        <li><a href="#privacy-policy">Privacy Policy</a></li>
+                        <li><a href="#terms-of-service">Terms of Service</a></li>
+                    </ul>
+                </nav>
+            </footer>
+        
+
+</body>
+</html>

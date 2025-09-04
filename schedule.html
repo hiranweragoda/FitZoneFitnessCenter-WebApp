@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>FitZone Gym Schedule</title>
+    <link rel="stylesheet" href="Trainers.css" />
+    <link rel="stylesheet" href="membership.css" />
+    <link rel="stylesheet" href="schedule.css" />
+    <style>
+        #menuSearch {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .schedule-container {
+            margin: 50px auto;
+            padding: 20px;
+            max-width: 900px;
+            text-align: center;
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .schedule-table th, .schedule-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .schedule-table th {
+            background-color: #1e3a8a;
+            color: white;
+        }
+
+        .schedule-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .schedule-table tr:hover {
+            background-color: #ddd;
+        }
+
+        .schedule-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #1e3a8a;
+        }
+    </style>
+    <script>
+        function searchMenu() {
+            let input = document.getElementById('menuSearch').value.toLowerCase();
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1> FitZone Fitness Center</h1>
+            <input type="text" id="menuSearch" onkeyup="searchMenu()" placeholder="Search menu...">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="membership.php">Membership</a></li>
+                    <li><a href="schedule.php">Schedule</a></li>
+                    <li><a href="Facilities.html">Facilities</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="trainers.php">Trainers</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="HTMLPage4.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gym Schedule Section -->
+    <div class="schedule-container">
+        <h2 class="schedule-title">FitZone Gym Weekly Schedule</h2>
+        <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Morning</th>
+                    <th>Afternoon</th>
+                    <th>Evening</th>
+                    <th>Option</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>Yoga - 7:00 AM</td>
+                    <td>HIIT - 1:00 PM</td>
+                    <td>Zumba - 6:00 PM</td>
+                   <td> <button class="buy-button" onclick="loginMessage()">Try</button></td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Cardio - 8:00 AM</td>
+                    <td>Strength Training - 2:00 PM</td>
+                    <td>Pilates - 7:00 PM</td>
+                    <td> <button class="buy-button" onclick="loginMessage()">Try</button></td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Spin Class - 7:30 AM</td>
+                    <td>Bootcamp - 12:30 PM</td>
+                    <td>Yoga - 5:30 PM</td>
+                    <td> <button class="buy-button" onclick="loginMessage()">Try</button></td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>Cardio Kickboxing - 9:00 AM</td>
+                    <td>TRX - 1:30 PM</td>
+                    <td>Zumba - 6:00 PM</td>
+                    <td> <button class="buy-button" onclick="loginMessage()">Try</button></td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>HIIT - 7:00 AM</td>
+                    <td>Strength Training - 2:00 PM</td>
+                    <td>Dance Class - 6:30 PM</td>
+                    <td> <button class="buy-button" onclick="loginMessage()">Try</button></td>
+                </tr>
+                <tr>
+                    <td>Saturday</td>
+                    <td>Spin Class - 8:00 AM</td>
+                    <td>Yoga - 12:00 PM</td>
+                    <td>Relaxation Stretch - 4:00 PM</td>
+                    <td> <button class="buy-button" onclick="loginMessage()">Try</button></td>
+                </tr>
+            
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function loginMessage() {
+    alert("Please log in first to Try to Schedule!");
+}
+
+    </script>
+
+    <footer>
+        <p>&copy;  2025  FitZone Fitness Center. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
